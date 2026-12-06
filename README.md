@@ -1,4 +1,8 @@
-
+<p align="center">
+  <img src="thierry_banner_25mb.gif"
+       width="100%"
+       alt="Thierry Ntaganira - GIS and Conservation Science">
+</p>
 # Hi, I'm Thierry NTAGANIRA 
 
 ### GIS | Remote Sensing | GeoAI | Conservation Science
