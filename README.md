@@ -1,8 +1,11 @@
- <p align="center">
-  <img src="thierry_banner_25mb.gif" width="100%" alt="Thierry Ntaganira - GIS and Conservation Science">
+
+<p align="center">
+  <img src="thierry_banner_25mb.gif"
+       width="100%"
+       alt="Thierry Ntaganira - GIS and Conservation Science">
 </p>
 
-<h1 align="center">Hi, I'm Thierry NTAGANIRA </h1>
+<h1 align="center">Hi, I'm Thierry NTAGANIRA 👋</h1>
 
 <h3 align="center">GIS | Remote Sensing | GeoAI | Conservation Science</h3>
 
@@ -12,24 +15,24 @@
 
 ---
 
-##  About Me
+## 🌍 About Me
 
 I am an early-career conservation scientist and MSc student in **Geographic Information Science for Environmental and Sustainable Development**, passionate about applying geospatial technologies, remote sensing, and spatial analysis to address environmental challenges and support biodiversity conservation.
 
 My interests lie at the intersection of geospatial science, ecological research, landscape analysis, and evidence-based conservation decision-making.
 
--  MSc student in Geographic Information Science for Environmental and Sustainable Development
--  Early-career conservation scientist
--  Interested in GIS, Remote Sensing, and GeoAI
--  Passionate about biodiversity conservation and landscape ecology
--  Interested in spatial modelling and data-driven environmental research
+- 🎓 MSc student in Geographic Information Science for Environmental and Sustainable Development
+- 🌿 Early-career conservation scientist
+- 🛰️ Interested in GIS, Remote Sensing, and GeoAI
+- 🐾 Passionate about biodiversity conservation and landscape ecology
+- 📊 Interested in spatial modelling and data-driven environmental research
 - 🇷🇼 Based in Rwanda
 
 ---
 
-##  Technical Skills & Tools
+## 🛠️ Technical Skills & Tools
 
-###  GIS and Remote Sensing
+### 🌍 GIS and Remote Sensing
 
 <p align="left">
   <img src="https://img.shields.io/badge/ArcGIS%20Pro-2C7A3F?style=for-the-badge&logo=esri&logoColor=white" />
@@ -38,7 +41,7 @@ My interests lie at the intersection of geospatial science, ecological research,
   <img src="https://img.shields.io/badge/Remote%20Sensing-267653?style=for-the-badge" />
 </p>
 
-###  Programming and Data Analysis
+### 💻 Programming and Data Analysis
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -47,7 +50,7 @@ My interests lie at the intersection of geospatial science, ecological research,
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
-###  Spatial Analysis and Modelling
+### 📊 Spatial Analysis and Modelling
 
 - Multi-Criteria Decision Analysis (MCDA)
 - Analytical Hierarchy Process (AHP)
@@ -58,25 +61,45 @@ My interests lie at the intersection of geospatial science, ecological research,
 
 ---
 
-##  Featured Projects
+## 🚀 Featured GIS Projects
 
-### 1. Rwanda Land Use/Land Cover Mapping
-Geospatial analysis and visualization of land-use and land-cover patterns to support environmental monitoring and landscape assessment.
+### 1. Rwanda Land Use/Land Cover (LULC) Mapping
 
-### 2. GIS-Based Accessibility Analysis
-Spatial assessment of building accessibility to road networks using GIS digitization and spatial analysis.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/thierry1010/gis-portfolio/main/LULC.jpg" width="85%" alt="Rwanda Land Use and Land Cover Map">
+</p>
+
+Geospatial analysis and visualization of Rwanda's land-use and land-cover patterns to support environmental monitoring, landscape assessment, and conservation planning.
+
+### 2. GIS-Based Building Accessibility Analysis
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/thierry1010/gis-portfolio/main/Digitizing.jpg" width="85%" alt="Building accessibility to road networks">
+</p>
+
+Assessment of building accessibility to road networks through GIS digitization and spatial analysis, demonstrating the application of geospatial techniques in accessibility evaluation.
 
 ### 3. Solar PV Suitability Analysis in Rwanda
-Application of GIS-based multi-criteria decision analysis to identify suitable locations for photovoltaic solar energy development.
 
-### 4. Conservation GIS and Biodiversity Research
-Exploring geospatial approaches to biodiversity conservation, habitat assessment, landscape ecology, and wildlife research.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/thierry1010/gis-portfolio/main/Pv_suitability.jpg" width="85%" alt="Solar photovoltaic suitability map of Rwanda">
+</p>
 
- **Explore my [GIS & Conservation Portfolio](https://github.com/thierry1010/gis-portfolio).**
+Application of GIS-based Multi-Criteria Decision Analysis (MCDA) to identify geographically suitable locations for photovoltaic solar energy development.
+
+### 4. Terrain and Slope Analysis
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/thierry1010/gis-portfolio/main/Slope.jpg" width="85%" alt="Rwanda slope analysis map">
+</p>
+
+Spatial assessment of terrain slope to understand topographic conditions and support land suitability evaluation.
+
+🔗 **Explore my [GIS & Conservation Portfolio](https://github.com/thierry1010/gis-portfolio).**
 
 ---
 
-##  GitHub Statistics
+## 📊 GitHub Statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=thierry1010&show_icons=true&hide_border=true&bg_color=173D32&title_color=A8CFAF&text_color=FFFFFF&icon_color=74C69D" height="180" alt="GitHub statistics" />
@@ -89,7 +112,7 @@ Exploring geospatial approaches to biodiversity conservation, habitat assessment
 
 ---
 
-##  Research Interests
+## 🔬 Research Interests
 
 - Conservation GIS and spatial ecology
 - Remote sensing and land-cover dynamics
@@ -100,13 +123,13 @@ Exploring geospatial approaches to biodiversity conservation, habitat assessment
 
 ---
 
-##  Let's Connect
+## 🤝 Let's Connect
 
 I am interested in connecting with GIS professionals, conservation scientists, researchers, and organizations working towards sustainable environmental management.
 
 - **GitHub:** [thierry1010](https://github.com/thierry1010)
 - **Location:** Rwanda
-- **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/thierry-ntag anira/)
+- **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/thierry-ntaganira/)
 
 ---
 
