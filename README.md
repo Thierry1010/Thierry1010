@@ -1,58 +1,95 @@
-<p align="center">
-  <img src="thierry_banner_25mb.gif"
-       width="100%"
-       alt="Thierry Ntaganira - GIS and Conservation Science">
+ <p align="center">
+  <img src="thierry_banner_25mb.gif" width="100%" alt="Thierry Ntaganira - GIS and Conservation Science">
 </p>
-# Hi, I'm Thierry NTAGANIRA 
 
-### GIS | Remote Sensing | GeoAI | Conservation Science
+<h1 align="center">Hi, I'm Thierry NTAGANIRA </h1>
 
-I am an early-career conservation scientist and MSc student in Geographic Information Systems (GIS), passionate about applying geospatial technologies, remote sensing, and spatial analysis to address environmental challenges and support biodiversity conservation.
+<h3 align="center">GIS | Remote Sensing | GeoAI | Conservation Science</h3>
+
+<p align="center">
+  <em>Using geospatial science to understand landscapes, inform decisions, and advance conservation.</em>
+</p>
+
+---
+
+##  About Me
+
+I am an early-career conservation scientist and MSc student in **Geographic Information Science for Environmental and Sustainable Development**, passionate about applying geospatial technologies, remote sensing, and spatial analysis to address environmental challenges and support biodiversity conservation.
 
 My interests lie at the intersection of geospatial science, ecological research, landscape analysis, and evidence-based conservation decision-making.
 
----
-
-## About Me
-
--  MSc student in Geographic Information Science for Environmental and Sustainable Development.
--  Early-career conservation scientist.
--  Interested in GIS, Remote Sensing and GeoAI.
--  Passionate about biodiversity conservation and landscape ecology.
--  Interested in spatial modelling and data-driven environmental research.
-- 🇷🇼 Based in Rwanda, working towards conservation impact through geospatial science.
+-  MSc student in Geographic Information Science for Environmental and Sustainable Development
+-  Early-career conservation scientist
+-  Interested in GIS, Remote Sensing, and GeoAI
+-  Passionate about biodiversity conservation and landscape ecology
+-  Interested in spatial modelling and data-driven environmental research
+- 🇷🇼 Based in Rwanda
 
 ---
 
-## 🛠️ Technical Skills
+##  Technical Skills & Tools
 
-| Category | Tools and Technologies |
-|---|---|
-| GIS & Spatial Analysis | ArcGIS Pro, QGIS |
-| Remote Sensing | Google Earth Engine, Sentinel-2, Landsat |
-| Programming | Python, R, JavaScript |
-| Geospatial Data | Raster and Vector Analysis |
-| Spatial Modelling | MCDA, AHP, Suitability Analysis |
-| Data Visualization | GIS Mapping, Thematic Cartography |
+###  GIS and Remote Sensing
+
+<p align="left">
+  <img src="https://img.shields.io/badge/ArcGIS%20Pro-2C7A3F?style=for-the-badge&logo=esri&logoColor=white" />
+  <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Remote%20Sensing-267653?style=for-the-badge" />
+</p>
+
+###  Programming and Data Analysis
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+###  Spatial Analysis and Modelling
+
+- Multi-Criteria Decision Analysis (MCDA)
+- Analytical Hierarchy Process (AHP)
+- Land Use/Land Cover (LULC) Analysis
+- Habitat Suitability Modelling
+- Raster and Vector Analysis
+- Spatial Analysis and Thematic Cartography
 
 ---
 
-## Featured Projects
+##  Featured Projects
 
 ### 1. Rwanda Land Use/Land Cover Mapping
-Geospatial analysis and visualization of land-use and land-cover patterns to support environmental monitoring.
+Geospatial analysis and visualization of land-use and land-cover patterns to support environmental monitoring and landscape assessment.
 
 ### 2. GIS-Based Accessibility Analysis
 Spatial assessment of building accessibility to road networks using GIS digitization and spatial analysis.
 
-### 3. Conservation GIS and Biodiversity Research
-Exploring geospatial approaches to biodiversity conservation, habitat assessment, and wildlife research.
+### 3. Solar PV Suitability Analysis in Rwanda
+Application of GIS-based multi-criteria decision analysis to identify suitable locations for photovoltaic solar energy development.
 
-🔗 Explore my [GIS Portfolio](https://github.com/thierry1010/gis-portfolio).
+### 4. Conservation GIS and Biodiversity Research
+Exploring geospatial approaches to biodiversity conservation, habitat assessment, landscape ecology, and wildlife research.
+
+ **Explore my [GIS & Conservation Portfolio](https://github.com/thierry1010/gis-portfolio).**
 
 ---
 
-## 🔬 Research Interests
+##  GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=thierry1010&show_icons=true&hide_border=true&bg_color=173D32&title_color=A8CFAF&text_color=FFFFFF&icon_color=74C69D" height="180" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thierry1010&layout=compact&hide_border=true&bg_color=173D32&title_color=A8CFAF&text_color=FFFFFF" height="180" alt="Most used programming languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=thierry1010&theme=dark&background=173D32&hide_border=true&ring=A8CFAF&fire=74C69D&currStreakLabel=A8CFAF" width="70%" alt="GitHub contribution streak" />
+</p>
+
+---
+
+##  Research Interests
 
 - Conservation GIS and spatial ecology
 - Remote sensing and land-cover dynamics
@@ -63,14 +100,16 @@ Exploring geospatial approaches to biodiversity conservation, habitat assessment
 
 ---
 
-## Let's Connect
+##  Let's Connect
 
 I am interested in connecting with GIS professionals, conservation scientists, researchers, and organizations working towards sustainable environmental management.
 
 - **GitHub:** [thierry1010](https://github.com/thierry1010)
 - **Location:** Rwanda
-- **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/thierry-ntaganira/)
+- **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/thierry-ntag anira/)
 
 ---
 
-*Using geospatial science to understand landscapes, inform decisions, and advance conservation.*
+<p align="center">
+  <em>Using geospatial science to understand landscapes, inform decisions, and advance conservation.</em>
+</p>
