@@ -1,5 +1,5 @@
 
-# Hi, I'm Thierry NTAGANIRA 👋
+# Hi, I'm Thierry NTAGANIRA 
 
 ### GIS | Remote Sensing | GeoAI | Conservation Science
 
@@ -9,13 +9,13 @@ My interests lie at the intersection of geospatial science, ecological research,
 
 ---
 
-## 🌍 About Me
+## About Me
 
-- 🎓 MSc student in Geographic Information Systems.
-- 🌿 Early-career conservation scientist.
-- 🛰️ Interested in GIS, Remote Sensing and GeoAI.
-- 🐾 Passionate about biodiversity conservation and landscape ecology.
-- 📊 Interested in spatial modelling and data-driven environmental research.
+-  MSc student in Geographic Information Science for Environmental and Sustainable Development.
+-  Early-career conservation scientist.
+-  Interested in GIS, Remote Sensing and GeoAI.
+-  Passionate about biodiversity conservation and landscape ecology.
+-  Interested in spatial modelling and data-driven environmental research.
 - 🇷🇼 Based in Rwanda, working towards conservation impact through geospatial science.
 
 ---
@@ -33,7 +33,7 @@ My interests lie at the intersection of geospatial science, ecological research,
 
 ---
 
-## 🗺️ Featured Projects
+## Featured Projects
 
 ### 1. Rwanda Land Use/Land Cover Mapping
 Geospatial analysis and visualization of land-use and land-cover patterns to support environmental monitoring.
@@ -59,7 +59,7 @@ Exploring geospatial approaches to biodiversity conservation, habitat assessment
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 I am interested in connecting with GIS professionals, conservation scientists, researchers, and organizations working towards sustainable environmental management.
 
