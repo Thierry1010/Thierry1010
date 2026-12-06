@@ -5,7 +5,7 @@
        alt="Thierry Ntaganira - GIS and Conservation Science">
 </p>
 
-<h1 align="center">Hi, I'm Thierry NTAGANIRA 👋</h1>
+<h1 align="center">Hi, I'm Thierry NTAGANIRA </h1>
 
 <h3 align="center">GIS | Remote Sensing | GeoAI | Conservation Science</h3>
 
@@ -15,24 +15,24 @@
 
 ---
 
-## 🌍 About Me
+##  About Me
 
 I am an early-career conservation scientist and MSc student in **Geographic Information Science for Environmental and Sustainable Development**, passionate about applying geospatial technologies, remote sensing, and spatial analysis to address environmental challenges and support biodiversity conservation.
 
 My interests lie at the intersection of geospatial science, ecological research, landscape analysis, and evidence-based conservation decision-making.
 
-- 🎓 MSc student in Geographic Information Science for Environmental and Sustainable Development
-- 🌿 Early-career conservation scientist
-- 🛰️ Interested in GIS, Remote Sensing, and GeoAI
-- 🐾 Passionate about biodiversity conservation and landscape ecology
-- 📊 Interested in spatial modelling and data-driven environmental research
+-  MSc student in Geographic Information Science for Environmental and Sustainable Development
+-  Early-career conservation scientist
+-  Interested in GIS, Remote Sensing, and GeoAI
+-  Passionate about biodiversity conservation and landscape ecology
+-  Interested in spatial modelling and data-driven environmental research
 - 🇷🇼 Based in Rwanda
 
 ---
 
-## 🛠️ Technical Skills & Tools
+##  Technical Skills & Tools
 
-### 🌍 GIS and Remote Sensing
+###  GIS and Remote Sensing
 
 <p align="left">
   <img src="https://img.shields.io/badge/ArcGIS%20Pro-2C7A3F?style=for-the-badge&logo=esri&logoColor=white" />
@@ -41,7 +41,7 @@ My interests lie at the intersection of geospatial science, ecological research,
   <img src="https://img.shields.io/badge/Remote%20Sensing-267653?style=for-the-badge" />
 </p>
 
-### 💻 Programming and Data Analysis
+###  Programming and Data Analysis
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -50,7 +50,7 @@ My interests lie at the intersection of geospatial science, ecological research,
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
-### 📊 Spatial Analysis and Modelling
+###  Spatial Analysis and Modelling
 
 - Multi-Criteria Decision Analysis (MCDA)
 - Analytical Hierarchy Process (AHP)
@@ -61,7 +61,7 @@ My interests lie at the intersection of geospatial science, ecological research,
 
 ---
 
-## 🚀 Featured GIS Projects
+##  Featured GIS Projects
 
 ### 1. Rwanda Land Use/Land Cover (LULC) Mapping
 
@@ -79,15 +79,7 @@ Geospatial analysis and visualization of Rwanda's land-use and land-cover patter
 
 Assessment of building accessibility to road networks through GIS digitization and spatial analysis, demonstrating the application of geospatial techniques in accessibility evaluation.
 
-### 3. Solar PV Suitability Analysis in Rwanda
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/thierry1010/gis-portfolio/main/Pv_suitability.jpg" width="85%" alt="Solar photovoltaic suitability map of Rwanda">
-</p>
-
-Application of GIS-based Multi-Criteria Decision Analysis (MCDA) to identify geographically suitable locations for photovoltaic solar energy development.
-
-### 4. Terrain and Slope Analysis
+### 3. Terrain and Slope Analysis
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/thierry1010/gis-portfolio/main/Slope.jpg" width="85%" alt="Rwanda slope analysis map">
@@ -95,11 +87,11 @@ Application of GIS-based Multi-Criteria Decision Analysis (MCDA) to identify geo
 
 Spatial assessment of terrain slope to understand topographic conditions and support land suitability evaluation.
 
-🔗 **Explore my [GIS & Conservation Portfolio](https://github.com/thierry1010/gis-portfolio).**
+ **Explore my [GIS & Conservation Portfolio](https://github.com/thierry1010/gis-portfolio).**
 
 ---
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=thierry1010&show_icons=true&hide_border=true&bg_color=173D32&title_color=A8CFAF&text_color=FFFFFF&icon_color=74C69D" height="180" alt="GitHub statistics" />
@@ -112,7 +104,15 @@ Spatial assessment of terrain slope to understand topographic conditions and sup
 
 ---
 
-## 🔬 Research Interests
+##  Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=thierry1010&label=Profile%20Visitors&color=267653&style=for-the-badge" alt="Profile visitors" />
+</p>
+
+---
+
+##  Research Interests
 
 - Conservation GIS and spatial ecology
 - Remote sensing and land-cover dynamics
@@ -123,7 +123,7 @@ Spatial assessment of terrain slope to understand topographic conditions and sup
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 I am interested in connecting with GIS professionals, conservation scientists, researchers, and organizations working towards sustainable environmental management.
 
